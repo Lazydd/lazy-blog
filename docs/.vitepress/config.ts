@@ -111,6 +111,9 @@ export default {
 		json: {
 			stringify: true,
 		},
+		build:{
+			chunkSizeWarningLimit: 2048
+		}
 	},
 	buildEnd: (config: SiteConfig) => {
 		createRssFile(config, githubLink);

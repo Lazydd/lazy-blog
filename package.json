@@ -24,23 +24,23 @@
 	],
 	"devDependencies": {
 		"@ddlazy/utils": "^0.0.7",
-		"@iconify/json": "^2.2.347",
-		"@types/node": "^26.6.6",
-		"@vitejs/plugin-vue-jsx": "^5.1.6",
-		"@vueuse/core": "^15.0.0",
+		"@iconify/json": "^2.2.571",
+		"@types/node": "^26.6.12",
+		"@vitejs/plugin-vue-jsx": "^5.1.8",
+		"@vueuse/core": "^15.1.0",
 		"feed": "^6.0.0",
 		"md5": "^2.3.0",
-		"sass": "^1.100.0",
-		"simple-git": "^4.0.2",
-		"unocss": "^66.6.8",
+		"sass": "^1.109.0",
+		"simple-git": "^4.3.0",
+		"unocss": "^66.15.0",
 		"vitepress": "^1.6.4",
-		"vitepress-theme-demoblock-fork": "^3.0.4"
+		"vitepress-theme-demoblock-fork": "3.0.4"
 	},
 	"dependencies": {
 		"markdown-it-mathjax3": "^4.3.2",
 		"medium-zoom": "^1.1.2",
-		"vite": "^8.3.8",
-		"vue": "^3.5.45"
+		"vite": "^8.4.4",
+		"vue": "^3.5.48"
 	},
 	"browserslist": [
 		"> 1%",

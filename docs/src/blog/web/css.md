@@ -74,7 +74,7 @@ const range = ref(100)
 }
 @keyframes RhI70WHf {
 	100% {
-	    background-position-y: -2880px;
+		background-position-y: -2880px;
 	}
 }
 ```
@@ -180,7 +180,9 @@ const range = ref(100)
 	bottom: -2px;
 	left: 100%;
 	width: 0;
-	transition: width 350ms, left 350ms;
+	transition:
+		width 350ms,
+		left 350ms;
 }
 .text-demo:hover:after {
 	left: 0;
@@ -839,6 +841,8 @@ const range = ref(100)
 </div>
 
 <style lang="scss">
+@use "sass:math";
+
 .g-number {
     position: absolute;
     width: 300px;
@@ -914,13 +918,13 @@ const range = ref(100)
 	}
 	@for $i from 0 through 15 { 
 		li:nth-child(#{$i}) {
-			$width: 15 + random(15) + px;
-			left: 15 + random(70) + px;
+			$width: 15 + #{math.random(15)} + px;
+			left: 15 + #{math.random(70)} + px;
 			top: 50%;
 			transform: translate(-50%, -50%);
 			width: $width;
 			height: $width;
-			animation: moveToTop #{random(6) + 3}s ease-in-out -#{calc(random(5000) / 1000)}s infinite;
+			animation: moveToTop #{math.random(6) + 3}s ease-in-out -#{calc(math.random(5000) / 1000)}s infinite;
 		}
 	}
 }
@@ -1052,16 +1056,16 @@ const range = ref(100)
 	}
 	@for $i from 0 through 15 {
 		li:nth-child(#{$i}) {
-			$width: 15 + random(15) + px;
-			left: 15 + random(70) + px;
+			$width: 15 + #{math.random(15)} + px;
+			left: 15 + #{math.random(70)} + px;
 			top: 50%;
 			transform: translate(-50%, -50%);
 			width: $width;
 			height: $width;
 			animation: moveToTop
-				#{random(6) +
+				#{math.random(6) +
 				3}s
-				ease-in-out -#{calc(random(5000) / 1000)}s
+				ease-in-out -#{calc(math.random(5000) / 1000)}s
 				infinite;
 		}
 	}
